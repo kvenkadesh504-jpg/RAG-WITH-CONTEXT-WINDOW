@@ -1,0 +1,7 @@
+streamlit>=1.57
+google-genai
+groq
+sentence-transformers
+pypdf
+python-docx
+numpy<2
